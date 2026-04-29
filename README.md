@@ -1,2 +1,8 @@
-# Data-Structure-Visualization
-An interactive Data Structure Visualizer that helps users understand core concepts through dynamic animations. Supports structures like arrays, stacks, queues, linked lists, and trees with step-by-step operations, making learning intuitive, engaging, and suitable for students and beginners.
+# Data-Structure
+This is website project for data structure visualization. 
+This project can be used by students and teachers to learn data structure clearly.
+
+# Technoly Usage
+We have made this visualizer website using html5, css3 and coreJS. 
+We haven't used any type of third party library.
+Even all the animation used in website are also coded by java script.
